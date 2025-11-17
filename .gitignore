@@ -1,0 +1,23 @@
+# Node modules (if any scripts are added)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+.env
+.env.local
+
+# Build artifacts
+dist/
+build/
